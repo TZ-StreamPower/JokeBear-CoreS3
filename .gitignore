@@ -1,0 +1,12 @@
+﻿.pio/
+.venv/
+__pycache__/
+.env
+reference/original/
+assets/generated/
+include/generated/
+data/
+*.bin
+*.elf
+backup/
+tmp/
